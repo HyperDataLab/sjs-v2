@@ -171,3 +171,10 @@ npm install <ten-thu-vien>
 ---
 
 🎯 **Happy Coding & Chúc team làm Frontend hiệu quả!**
+
+## Deploy to Cloudflare Workers
+
+`global.hyperdatalab.org` is served as Cloudflare Workers static assets (Worker `hyperdatalab-global`, config in `wrangler.jsonc`, SPA fallback via `not_found_handling`). Public build values live in `.env.production`.
+
+- `npm run deploy`: build and deploy (`npx wrangler login` first).
+- `npm run preview`: build and serve locally with Wrangler.
